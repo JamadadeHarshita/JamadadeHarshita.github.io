@@ -4,6 +4,7 @@ import {
 } from "./components";
 import Achievements from './components/Achievements';
 import Chatbot from './components/Chatbot';
+import Publications from './components/Publications';
 import './index.scss';
 import { LangContext } from './i18n/LangContext';
 import { translations, Lang } from './i18n/translations';
@@ -50,6 +51,7 @@ function App() {
       <ScrollReveal><Expertise /></ScrollReveal>
       <ScrollReveal delay={50}><Timeline /></ScrollReveal>
       <ScrollReveal delay={50}><Project /></ScrollReveal>
+      <ScrollReveal delay={50}><Publications /></ScrollReveal>
       <ScrollReveal delay={50}><Achievements /></ScrollReveal>
       <ScrollReveal delay={50}><Contact /></ScrollReveal>
       <Footer />
