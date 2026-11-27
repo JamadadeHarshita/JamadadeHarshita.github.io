@@ -1,6 +1,6 @@
 import React from "react";
 import '../assets/styles/Publications.scss';
-import ietCover from '../assets/images/cover.png';
+import ietCover from '../assets/images/iet-software.jpg';
 
 interface Publication {
   year: string;
