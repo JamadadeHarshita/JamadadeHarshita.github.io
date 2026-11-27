@@ -1,0 +1,124 @@
+.publications-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 40px 10%;
+  width: 100%;
+  box-sizing: border-box;
+
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+    text-align: left;
+    background: linear-gradient(135deg, #ffffff 60%, #e8c9a0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+.publications-list {
+  width: 100%;
+  border-top: 1px solid rgba(232, 201, 160, 0.15);
+}
+
+.publication-row {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(232, 201, 160, 0.15);
+  text-decoration: none;
+  transition: background 0.2s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.02);
+
+    .publication-cover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+    }
+
+    .publication-link {
+      background: rgba(232, 201, 160, 0.1);
+      border-color: #e8c9a0;
+    }
+  }
+}
+
+.publication-cover {
+  width: 100px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  flex-shrink: 0;
+}
+
+.publication-info {
+  flex: 1;
+
+  .publication-year {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.85rem;
+    color: #e8c9a0;
+    letter-spacing: 0.5px;
+  }
+
+  h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 6px 0 6px;
+    line-height: 1.4;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.55);
+    margin: 0 0 12px;
+  }
+}
+
+.publication-meta {
+  display: flex;
+  gap: 8px;
+}
+
+.publication-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: rgba(232, 201, 160, 0.1);
+  color: #e8c9a0;
+  border: 1px solid rgba(232, 201, 160, 0.25);
+}
+
+.publication-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #e8c9a0;
+  white-space: nowrap;
+  padding: 6px 16px;
+  border: 1.5px solid rgba(232, 201, 160, 0.4);
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+@media screen and (max-width: 768px) {
+  .publications-container {
+    padding: 40px 5%;
+  }
+
+  .publication-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .publication-cover {
+    width: 80px;
+  }
+}
